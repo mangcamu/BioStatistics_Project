@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_freq_univariate",
+  "source_file": "BioStatistics.sas",
+  "source_blob_sha": "42722104e6c6add47c8eca4a89ce9cc3a3dc5864",
+  "source_commit": "3b37a1e0d4ec69d6d4ba3db05723c8decbb89122",
+  "notes": "Part 1 of BioStatistics.sas: PROC FREQ on the categorical variables and PROC UNIVARIATE on the continuous variables of the student-por sheet, unchanged from upstream except the hardcoded PROC IMPORT xlsx path is replaced with an inline DATALINES sample matching the same column schema (gender, address, famsize, schoolsup, activities, nursery, Final_grade, age, failures, traveltime, studytime, famrel, freetime, goout)."
+}

@@ -1,0 +1,101 @@
+           The LOGISTIC Procedure           
+             Model Information              
+
+Data Set                   WORK.STUDENTSDATA
+Response Variable          Final_grade      
+Number of Response Levels  2                
+Model                      binary logit     
+Optimization Technique     Fisher's scoring 
+
+Number of Observations Read        40
+Number of Observations Used        40
+
+             Response Profile              
+ Probability modeled is Final_grade='Pass' 
+
+Ordered Value  Final_grade  Total Frequency
+-------------  -----------  ---------------
+            1  Fail                      13
+            2  Pass                      27
+
+        Class Level Information        
+
+                       Design Variables
+Class        Value                     
+-----------  --------  ----------------
+Final_grade  Fail                     1
+             Pass                     0
+address      Rural                    0
+             Urban                    1
+schoolsup    no                       0
+             yes                      1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                Model Fit Statistics                
+
+Criterion   Intercept Only  Intercept and Covariates
+----------  --------------  ------------------------
+AIC                 52.446                    35.778
+SC                  54.135                    40.845
+-2 Log L            50.446                    29.778
+Dispersion               .                    1.0000
+
+                                                   
+--------  --------  ---------------------  --------
+R-Square    0.4035  Max-rescaled R-Square    0.5630
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     20.6686         2      <.0001
+Score                17.9762         2      0.0001
+Wald                 10.5347         2      0.0052
+
+                   Analysis of Maximum Likelihood Estimates                    
+
+Parameter                  DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ----------  ----------
+Intercept                   1   -2.1819          1.0553      4.2747      0.0387
+address    Urban            1    3.8909          1.1988     10.5347      0.0012
+schoolsup  yes              1    2.6608          1.3275      4.0172      0.0450
+
+         Wald Confidence Interval for Parameters         
+
+Parameter            95% Wald CL Lower  95% Wald CL Upper
+---------  --------  -----------------  -----------------
+Intercept                      -4.2502            -0.1135
+address    Urban                1.5413             6.2404
+schoolsup  yes                  0.0588             5.2627
+
+  Deviance and Pearson Goodness-of-Fit Statistics  
+
+Criterion     Value        DF  Value/DF  Pr > ChiSq
+---------  --------  --------  --------  ----------
+Deviance    29.7779        37    0.8048      0.7946
+Pearson     98.3357        37    2.6577      <.0001
+
+Hosmer and Lemeshow Goodness-of-Fit Test
+
+Chi-Square        DF  Pr > ChiSq
+----------  --------  ----------
+   81.3732         7      <.0001
+
+    Profile Likelihood Confidence Limits for Odds Ratios     
+
+                                        95% Confidence Limits
+Effect                  Point Estimate                       
+----------------------  --------------  ----------  ---------
+address Urban vs Rural          48.953       6.686   >999.999
+schoolsup yes vs no             14.307       1.496    374.852
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      79.2  Somers' D     0.709
+Percent Discordant       8.3  Gamma         0.811
+Percent Tied            12.5  Tau-a         0.319
+Pairs                    351  c             0.855
+

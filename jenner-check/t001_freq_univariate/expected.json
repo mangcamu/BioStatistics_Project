@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-19T10:35:23Z",
+  "_captured_run_id": "r_c2e9aae11c6e4541ace3cc1b7cadf17a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $famsizef defined (2 ranges).",
+    "NOTE: Wrote StudentsData (24 rows, 14 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

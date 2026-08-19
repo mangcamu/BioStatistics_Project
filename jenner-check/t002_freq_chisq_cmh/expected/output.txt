@@ -1,0 +1,55 @@
+                  Address as Categorical variable of interest and Final_grade as the response variable
+
+                                                   The FREQ Procedure
+
+Table of address by Final_grade
+
+Frequency
+Percent
+Row Pct
+
+address |      Pass |      Fail |      Total
+--------+-----------+-----------+-----------
+Urban   |        13 |         1 |         14
+        |     54.17 |      4.17 |      58.33
+        |     92.86 |      7.14 |     100.00
+--------+-----------+-----------+-----------
+Rural   |         3 |         7 |         10
+        |     12.50 |     29.17 |      41.67
+        |     30.00 |     70.00 |     100.00
+--------+-----------+-----------+-----------
+Total   |        16 |         8 |         24
+
+Statistics for Table of address by Final_grade
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 10.3714       0.0013
+Likelihood Ratio Chi-Square               1 11.1305       0.0008
+Continuity Adj. Chi-Square                1 7.7357       0.0054
+Mantel-Haenszel Chi-Square                1 9.9393       0.0016
+
+Phi Coefficient                      0.6574
+Contingency Coefficient              0.5493
+Cramer's V                           0.6574
+
+WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                           13
+Left-sided Pr <= F                             0.9999
+Right-sided Pr >= F                            0.0023
+
+Table Probability (P)                          0.0023
+Two-sided Pr <= P                              0.0023
+
+
+Cochran-Mantel-Haenszel Statistics for Table of address by Final_grade
+
+Statistic                             Value     DF         Prob
+--------------------------------------------------------------
+Nonzero Correlation                  9.9393      1       0.0016
+Row Mean Scores Differ               9.9393      1       0.0016
+General Association                  9.9393      1       0.0016
+
