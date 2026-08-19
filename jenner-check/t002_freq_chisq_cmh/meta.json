@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_chisq_cmh",
+  "source_file": "BioStatistics.sas",
+  "source_blob_sha": "42722104e6c6add47c8eca4a89ce9cc3a3dc5864",
+  "source_commit": "3b37a1e0d4ec69d6d4ba3db05723c8decbb89122",
+  "notes": "Part 2 of BioStatistics.sas: the address*Final_grade PROC FREQ (order=data, nocol nopct chisq cmh) reproduced verbatim as the representative case of the five near-identical crosstabs upstream runs (Gender, Address, Schoolsup, Activities, Nursery, each against Final_grade). The hardcoded PROC IMPORT xlsx path is replaced with an inline DATALINES sample matching the same two-column schema."
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-19T10:35:35Z",
+  "_captured_run_id": "r_bb9a66272aa347dca81c77f85f9f8479",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote StudentsData (40 rows, 3 columns).",
+    "NOTE: PROC LOGISTIC data=StudentsData",
+    "NOTE: PROC LOGISTIC ODS Graphics generated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

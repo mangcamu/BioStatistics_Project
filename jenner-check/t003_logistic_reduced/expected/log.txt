@@ -1,0 +1,29 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA StudentsData
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: Read 40 rows from DATALINES.
+NOTE: Wrote StudentsData (40 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC LOGISTIC data=StudentsData
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: ODS plot written: logistic_oddsratio.spec.json
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: ODS plot written: logistic_leverage.spec.json
+NOTE: ODS plot written: logistic_dfbetas_Intercept.spec.json
+NOTE: ODS plot written: logistic_dfbetas_C_address__Treatment_reference__Rural____T_Urban_.spec.json
+NOTE: ODS plot written: logistic_dfbetas_C_schoolsup__Treatment_reference__no____T_yes_.spec.json
+NOTE: ODS plot written: logistic_leverage.spec.json
+NOTE: ODS plot written: logistic_cooksd.spec.json
+NOTE: ODS plot written: logistic_dfbetas_Intercept.spec.json
+NOTE: ODS plot written: logistic_dfbetas_C_address__Treatment_reference__Rural____T_Urban_.spec.json
+NOTE: ODS plot written: logistic_dfbetas_C_schoolsup__Treatment_reference__no____T_yes_.spec.json
+NOTE: ODS plot written: logistic_phat.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: ODS Graphics is OFF.

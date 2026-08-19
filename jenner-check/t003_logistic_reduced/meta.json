@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_logistic_reduced",
+  "source_file": "BioStatistics.sas",
+  "source_blob_sha": "42722104e6c6add47c8eca4a89ce9cc3a3dc5864",
+  "source_commit": "3b37a1e0d4ec69d6d4ba3db05723c8decbb89122",
+  "notes": "Part 3 of BioStatistics.sas: the second PROC LOGISTIC call ('Fitted using significant variables', address + schoolsup against Final_grade), unchanged from upstream, which the accompanying project report identifies as the best-fitting reduced model. The hardcoded PROC IMPORT xlsx path is replaced with a 40-row inline DATALINES sample matching the same schema, sized up from the Part 2 sample so the model converges without quasi-complete separation."
+}
